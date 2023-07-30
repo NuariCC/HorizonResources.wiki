@@ -1,6 +1,6 @@
 ## Installation
 
-1. Download the latest release of [HorizonResource](https://github.com/NuariCC/HorizonResources/releases/latest).
+1. Download the latest release of [HorizonResources](https://github.com/NuariCC/HorizonResources/releases/latest).
 2. Unzip the downloaded archive and navigate to `HorizonResources/Addons`.
 3. Copy the `AngryAssignments` folder into `<your WoW folder>/Interface/Addons`.
 
@@ -9,14 +9,14 @@
 
 > :information_source: You don't need to setup pages if you are not a raid leader or assistant. You will get them automatically when a raid leader shares them with you before bosses.
 
-#### If you want to use only some of the predefined pages
+#### Only certain pages
 
 1. Open the AngryAssignments in-game (by typing `/aa`) and click *Toggle Window*.
 2. Click the *Add* button in bottom-left corner of the window and type in the name of the page.
 3. Copy&Paste the selected page content from `HorizonResources/AA_pages/<path to the page>` to the in-game page window and click the *Accept* button.
 4. Repeat from step 2 for each page you want to use.
 
-#### If you want to get all of the pages and the default configuration
+#### All pages and the default configuration
 > :warning: This approach will overwrite your current AA configuration, if there is any. Use with care and always backup your AA configuration!
 
 1. Navigate to `HorizonResources/AA_pages/`.
@@ -39,14 +39,14 @@ You can access the **Window** through the **Interface** (*Toggle Window* button)
 The **Display** will be the most important component to you. This is where the pages will be displayed (in a nice, human-readable form with colors and icons) during the raids and as such, the **Display** will likely need some adjusting to fit your UI or screen size. When you first use the addon, the **Display** won't be visible to you, as there is no content to be shown. If you want to configure the **Display**, you need to have some page that can be displayed first. You can either:
 
 1. Use an arbitrary page you have available - this will be possible only if someone has already shared some page with you, most likely during one of our raids.
-2. Use one of our predefined pages available in the [HorizonResources](https://github.com/NuariCC/HorizonResources/tree/main/AA_pages) (see the [Pages Setup](#if-you-want-to-use-only-some-of-the-pre-defined-pages) )
+2. Use one of our predefined pages available in the [HorizonResources](https://github.com/NuariCC/HorizonResources/tree/main/AA_pages) (see the [Pages Setup](#only-certain-pages) )
 3. Create a brand new page with some custom content.
 
-When you obtain a page by one of the outlined steps, you can then select the page in the **Window** component and click the *Send and Display* button in the lower-right corner. This particular screenshot shows our version of a Magtheridon AA page which you can get at [this link](https://github.com/NuariCC/HorizonResources/blob/main/AA_pages/Magtheridon/Magtheridon%20N.txt).
+When you obtain a page by one of the outlined steps, you can then select the page in the **Window** component and click the *Send and Display* button in the bottom-right corner. This particular screenshot shows our version of a Magtheridon AA page which you can get at [this link](https://github.com/NuariCC/HorizonResources/blob/main/AA_pages/Magtheridon/Magtheridon%20N.txt).
 
 ![AA_display](https://github.com/NuariCC/HorizonResources/assets/120322864/9afcd12f-7540-4932-9e24-234373b615bd)
 
-### Help! My Display looks different and is too small/large/cluttered/...
+### Help! My Display looks different and is too small/large/cluttered
 
 This is the part where you need to configure the **Display** to suit your needs. There are multiple configuration options in the **Interface** at your disposal.
 
@@ -82,7 +82,7 @@ By default, the displayed page will be top-anchored at the configuration bar and
 
 ![AA_direction](https://github.com/NuariCC/HorizonResources/assets/120322864/5eeeb897-91b1-49e3-b1e0-e8ee0aba622c)
 
-### The Display is annoying during boss fights
+## The Display is annoying during boss fights :expressionless:
 
 Oh yes, this is especially annoying if you have no assignments and you know the fight in and out. Luckily, the addon has a solution for this problem too: *keybinds*. You can set your own AA-related keybinds directly in the in-game keybinds menu. The most useful keybind for everyone is the *Toggle Display* that allows you to quickly show or hide the **Display** component whenever you need to (e.g., when the boss phase changes and you need to double check your assignments). For raid leaders and assistants that are in charge of AA during the raids, I'd recommend keybinding the *Toggle Window* and *Output Assignments to Chat* as well.
 
