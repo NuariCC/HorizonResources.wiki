@@ -39,7 +39,7 @@ You can access the **Window** through the **Interface** (*Toggle Window* button)
 The **Display** will be the most important component to you. This is where the pages will be displayed (in a nice, human-readable form with colors and icons) during the raids and as such, the **Display** will likely need some adjusting to fit your UI or screen size. When you first use the addon, the **Display** won't be visible to you, as there is no content to be shown. If you want to configure the **Display**, you need to have some page that can be displayed first. You can either:
 
 1. Use an arbitrary page you have available - this will be possible only if someone has already shared some page with you, most likely during one of our raids.
-2. Use one of our predefined pages available in the [HorizonResources](https://github.com/NuariCC/HorizonResources/tree/main/AA_pages) (see the [Pages Setup](#only-certain-pages) )
+2. Use one of our predefined pages available in the [HorizonResources](https://github.com/NuariCC/HorizonResources/tree/main/AA_pages) (see the [Pages Setup: Only certain pages](#only-certain-pages) )
 3. Create a brand new page with some custom content.
 
 When you obtain a page by one of the outlined steps, you can then select the page in the **Window** component and click the *Send and Display* button in the bottom-right corner. This particular screenshot shows our version of a Magtheridon AA page which you can get at [this link](https://github.com/NuariCC/HorizonResources/blob/main/AA_pages/Magtheridon/Magtheridon%20N.txt).
